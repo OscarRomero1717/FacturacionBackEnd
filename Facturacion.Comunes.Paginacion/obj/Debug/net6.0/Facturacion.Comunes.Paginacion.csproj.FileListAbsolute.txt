@@ -1,0 +1,15 @@
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\bin\Debug\net6.0\Facturacion.Comunes.Paginacion.deps.json
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\bin\Debug\net6.0\Facturacion.Comunes.Paginacion.dll
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\bin\Debug\net6.0\Facturacion.Comunes.Paginacion.pdb
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\bin\Debug\net6.0\Facturacion.Comunes.Collection.dll
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\bin\Debug\net6.0\Facturacion.Comunes.Collection.pdb
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\obj\Debug\net6.0\Facturacion.Comunes.Paginacion.csproj.AssemblyReference.cache
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\obj\Debug\net6.0\Facturacion.Comunes.Paginacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\obj\Debug\net6.0\Facturacion.Comunes.Paginacion.AssemblyInfoInputs.cache
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\obj\Debug\net6.0\Facturacion.Comunes.Paginacion.AssemblyInfo.cs
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\obj\Debug\net6.0\Facturacion.Comunes.Paginacion.csproj.CoreCompileInputs.cache
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\obj\Debug\net6.0\Facturac.0B459464.Up2Date
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\obj\Debug\net6.0\Facturacion.Comunes.Paginacion.dll
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\obj\Debug\net6.0\refint\Facturacion.Comunes.Paginacion.dll
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\obj\Debug\net6.0\Facturacion.Comunes.Paginacion.pdb
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Paginacion\obj\Debug\net6.0\ref\Facturacion.Comunes.Paginacion.dll

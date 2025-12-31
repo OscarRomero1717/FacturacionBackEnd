@@ -1,0 +1,70 @@
+[
+  {
+    "ContainingType": "Facturacion.Api.Controllers.ClientesController",
+    "Method": "ObtenerClientes",
+    "RelativePath": "Clientes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Facturacion.Api.Controllers.FacturasController",
+    "Method": "CrearFactura",
+    "RelativePath": "Facturas",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "comando",
+        "Type": "Facturacion.EventHandlers._01.Comandos.FacturaCreacionComando",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Facturacion.Api.Controllers.FacturasController",
+    "Method": "ActualizarFactura",
+    "RelativePath": "Facturas/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "command",
+        "Type": "Facturacion.Dominio._03.Dto.DtoFacturaCreacion",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Facturacion.Api.Controllers.FacturasController",
+    "Method": "ObtenerTodosFactura",
+    "RelativePath": "Facturas/{pagina}/{tomar}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pagina",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "tomar",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

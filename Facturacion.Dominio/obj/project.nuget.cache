@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "xXeoyPgkKTc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\almen\\source\\repos\\Facturacion\\Facturacion.Dominio\\Facturacion.Dominio.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\almen\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

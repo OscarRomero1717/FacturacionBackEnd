@@ -1,0 +1,11 @@
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\bin\Debug\net6.0\Facturacion.Comunes.Collection.deps.json
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\bin\Debug\net6.0\Facturacion.Comunes.Collection.dll
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\bin\Debug\net6.0\Facturacion.Comunes.Collection.pdb
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\obj\Debug\net6.0\Facturacion.Comunes.Collection.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\obj\Debug\net6.0\Facturacion.Comunes.Collection.AssemblyInfoInputs.cache
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\obj\Debug\net6.0\Facturacion.Comunes.Collection.AssemblyInfo.cs
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\obj\Debug\net6.0\Facturacion.Comunes.Collection.csproj.CoreCompileInputs.cache
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\obj\Debug\net6.0\Facturacion.Comunes.Collection.dll
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\obj\Debug\net6.0\refint\Facturacion.Comunes.Collection.dll
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\obj\Debug\net6.0\Facturacion.Comunes.Collection.pdb
+C:\Users\almen\source\repos\Facturacion\Facturacion.Comunes.Collection\obj\Debug\net6.0\ref\Facturacion.Comunes.Collection.dll

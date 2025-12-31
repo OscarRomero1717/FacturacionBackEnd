@@ -1,0 +1,86 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01.Api", "01.Api", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02.Aplicacion", "02.Aplicacion", "{CC632454-0E2B-41D6-AFF5-F3CF0700AF2A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03.Dominio", "03.Dominio", "{A3130288-EBE1-42F2-A60F-C84413DFFF7F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "04.Infrastructura", "04.Infrastructura", "{977BCF5B-B25B-453D-92AB-E094C16C6C0C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "05.Comunes", "05.Comunes", "{ABBBFD05-F599-4997-95B8-39D8AAA0A7D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Facturacion.Api", "Facturacion.Api\Facturacion.Api.csproj", "{93438F6D-20B1-44FC-9DC3-66F51BAD33F9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Facturacion.Infrastructura", "Facturacion.Infrastructura\Facturacion.Infrastructura.csproj", "{8B7017E1-62E4-4DB2-A8F6-107C6B6BEEA2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Facturacion.Dominio", "Facturacion.Dominio\Facturacion.Dominio.csproj", "{1A0780CD-9EBE-4926-A0B7-9F348C87B597}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01.Querys", "01.Querys", "{5A4D2EF8-6A8D-4A31-8F12-4C59C0DF666A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02.EventHandlers", "02.EventHandlers", "{D1D09BF0-2B68-420F-94FF-E67A6EF9E4FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Facturacion.Aplicacion.Querys", "Facturacion.Aplicacion.Querys\Facturacion.Aplicacion.Querys.csproj", "{CF1D509E-BA7A-4C19-8B3A-0313A91C34D6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Facturacion.Comunes.Collection", "Facturacion.Comunes.Collection\Facturacion.Comunes.Collection.csproj", "{09B5E21C-A8D4-4A86-8216-85DE33247BAE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Facturacion.Comunes.Paginacion", "Facturacion.Comunes.Paginacion\Facturacion.Comunes.Paginacion.csproj", "{BCE0F106-BE4E-4490-9FFE-6EE65D941BDA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Facturacion.EventHandlers", "Facturacion.EventHandlers\Facturacion.EventHandlers.csproj", "{B375B6AF-104E-48E1-8769-F62A8C84A3D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{93438F6D-20B1-44FC-9DC3-66F51BAD33F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93438F6D-20B1-44FC-9DC3-66F51BAD33F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93438F6D-20B1-44FC-9DC3-66F51BAD33F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93438F6D-20B1-44FC-9DC3-66F51BAD33F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8B7017E1-62E4-4DB2-A8F6-107C6B6BEEA2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B7017E1-62E4-4DB2-A8F6-107C6B6BEEA2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B7017E1-62E4-4DB2-A8F6-107C6B6BEEA2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B7017E1-62E4-4DB2-A8F6-107C6B6BEEA2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1A0780CD-9EBE-4926-A0B7-9F348C87B597}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1A0780CD-9EBE-4926-A0B7-9F348C87B597}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1A0780CD-9EBE-4926-A0B7-9F348C87B597}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1A0780CD-9EBE-4926-A0B7-9F348C87B597}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF1D509E-BA7A-4C19-8B3A-0313A91C34D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF1D509E-BA7A-4C19-8B3A-0313A91C34D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF1D509E-BA7A-4C19-8B3A-0313A91C34D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF1D509E-BA7A-4C19-8B3A-0313A91C34D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09B5E21C-A8D4-4A86-8216-85DE33247BAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09B5E21C-A8D4-4A86-8216-85DE33247BAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09B5E21C-A8D4-4A86-8216-85DE33247BAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09B5E21C-A8D4-4A86-8216-85DE33247BAE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCE0F106-BE4E-4490-9FFE-6EE65D941BDA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCE0F106-BE4E-4490-9FFE-6EE65D941BDA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCE0F106-BE4E-4490-9FFE-6EE65D941BDA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCE0F106-BE4E-4490-9FFE-6EE65D941BDA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B375B6AF-104E-48E1-8769-F62A8C84A3D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B375B6AF-104E-48E1-8769-F62A8C84A3D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B375B6AF-104E-48E1-8769-F62A8C84A3D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B375B6AF-104E-48E1-8769-F62A8C84A3D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{93438F6D-20B1-44FC-9DC3-66F51BAD33F9} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{8B7017E1-62E4-4DB2-A8F6-107C6B6BEEA2} = {977BCF5B-B25B-453D-92AB-E094C16C6C0C}
+		{1A0780CD-9EBE-4926-A0B7-9F348C87B597} = {A3130288-EBE1-42F2-A60F-C84413DFFF7F}
+		{5A4D2EF8-6A8D-4A31-8F12-4C59C0DF666A} = {CC632454-0E2B-41D6-AFF5-F3CF0700AF2A}
+		{D1D09BF0-2B68-420F-94FF-E67A6EF9E4FB} = {CC632454-0E2B-41D6-AFF5-F3CF0700AF2A}
+		{CF1D509E-BA7A-4C19-8B3A-0313A91C34D6} = {5A4D2EF8-6A8D-4A31-8F12-4C59C0DF666A}
+		{09B5E21C-A8D4-4A86-8216-85DE33247BAE} = {ABBBFD05-F599-4997-95B8-39D8AAA0A7D1}
+		{BCE0F106-BE4E-4490-9FFE-6EE65D941BDA} = {ABBBFD05-F599-4997-95B8-39D8AAA0A7D1}
+		{B375B6AF-104E-48E1-8769-F62A8C84A3D6} = {D1D09BF0-2B68-420F-94FF-E67A6EF9E4FB}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2E21062E-3DF1-400C-9BE8-9C95135C2013}
+	EndGlobalSection
+EndGlobal
